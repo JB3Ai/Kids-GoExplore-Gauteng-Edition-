@@ -33,6 +33,10 @@ npm run dev
 
 The development command starts `tsx server.ts`, whose source uses port **3000**. For validation, `package.json` also defines `npm run lint` and `npm run build`. These have not been executed as part of this README update.
 
+## Development resources
+
+- [Original Kids GoExplore project in Google AI Studio](https://ai.studio/apps/5dd7202b-76ae-44df-bae8-17d9381633b3)
+
 ## Data and family safety
 
 Venue records may contain placeholders or stale details. Verify each venue's location, age suitability, hours, prices and accessibility using authoritative sources before visiting. The prototype stores family profile fields; review privacy, consent and server access controls before using real children's information.
